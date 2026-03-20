@@ -1,0 +1,232 @@
+2025-06-25 17:18:44 - main - INFO - Radar Signal Classification
+2025-06-25 17:18:44 - main - INFO - ==================================================
+2025-06-25 17:18:44 - main - INFO - Training Dataset: /Users/felixsuarez/Downloads/dataset_unificado.hdf5
+2025-06-25 17:18:44 - main - INFO - Testing Dataset: Split from training
+2025-06-25 17:18:44 - main - INFO - Data Percentage: 1.0
+2025-06-25 17:18:44 - main - INFO - Samples Per Class: 20000
+2025-06-25 17:18:44 - main - INFO - Combine AM Signals: True
+2025-06-25 17:18:44 - main - INFO - Model Type: tf
+2025-06-25 17:18:44 - main - INFO - Epochs: 30
+2025-06-25 17:18:44 - main - INFO - Batch Size: 64
+2025-06-25 17:18:44 - main - INFO - Cross Validation: False
+2025-06-25 17:18:44 - main - INFO - Use Class Weights: True
+2025-06-25 17:18:44 - main - INFO - Use Early Stopping: True
+2025-06-25 17:18:44 - main - INFO - ==================================================
+2025-06-25 17:18:44 - main - INFO - Initializing data loader...
+2025-06-25 17:18:44 - src.data_loader - INFO - Central frequency mapping initialized:
+2025-06-25 17:18:44 - src.data_loader - INFO -   AM-DSB: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   AM-SSB: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   ASK: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   BPSK: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   FMCW: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   PULSED_Air-Ground-MTI: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   PULSED_Airborne-detection: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   PULSED_Airborne-range: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   PULSED_Ground mapping: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   AM_combined: 2.45 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   LTE: 5.9 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   5G_NR: 5.9 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   WiFi: 3.7 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   ITS-G5: 5.9 GHz
+2025-06-25 17:18:44 - src.data_loader - INFO -   C-V2X_PC5: 5.9 GHz
+2025-06-25 17:18:44 - main - INFO - Loading and preprocessing data...
+2025-06-25 17:18:44 - src.data_loader - INFO - Loading data from /Users/felixsuarez/Downloads/dataset_unificado.hdf5
+2025-06-25 17:18:51 - src.data_loader - INFO - Total keys in the HDF5 file: 567002
+2025-06-25 17:18:54 - src.data_loader - INFO - 
+Signals found by class:
+2025-06-25 17:18:54 - src.data_loader - INFO - AM-DSB: 63000 signals
+2025-06-25 17:18:54 - src.data_loader - INFO - Example key for AM-DSB: hdf5_('AM-DSB', 'AM radio', '0', '0')
+2025-06-25 17:18:54 - src.data_loader - INFO - AM-SSB: 63000 signals
+2025-06-25 17:18:54 - src.data_loader - INFO - Example key for AM-SSB: hdf5_('AM-SSB', 'AM radio', '0', '0')
+2025-06-25 17:18:54 - src.data_loader - INFO - ASK: 63000 signals
+2025-06-25 17:18:54 - src.data_loader - INFO - Example key for ASK: hdf5_('ASK', 'short-range', '0', '0')
+2025-06-25 17:18:54 - src.data_loader - INFO - BPSK: 63000 signals
+2025-06-25 17:18:54 - src.data_loader - INFO - Example key for BPSK: hdf5_('BPSK', 'SATCOM', '0', '0')
+2025-06-25 17:18:54 - src.data_loader - INFO - FMCW: 63000 signals
+2025-06-25 17:18:54 - src.data_loader - INFO - Example key for FMCW: hdf5_('FMCW', 'Radar Altimeter', '0', '0')
+2025-06-25 17:18:54 - src.data_loader - INFO - PULSED_Air-Ground-MTI: 63000 signals
+2025-06-25 17:18:54 - src.data_loader - INFO - Example key for PULSED_Air-Ground-MTI: hdf5_('PULSED', 'Air-Ground-MTI', '0', '0')
+2025-06-25 17:18:54 - src.data_loader - INFO - PULSED_Airborne-detection: 63000 signals
+2025-06-25 17:18:54 - src.data_loader - INFO - Example key for PULSED_Airborne-detection: hdf5_('PULSED', 'Airborne-detection', '0', '0')
+2025-06-25 17:18:54 - src.data_loader - INFO - PULSED_Airborne-range: 63000 signals
+2025-06-25 17:18:54 - src.data_loader - INFO - Example key for PULSED_Airborne-range: hdf5_('PULSED', 'Airborne-range', '0', '0')
+2025-06-25 17:18:54 - src.data_loader - INFO - PULSED_Ground mapping: 63000 signals
+2025-06-25 17:18:54 - src.data_loader - INFO - Example key for PULSED_Ground mapping: hdf5_('PULSED', 'Ground mapping', '0', '0')
+2025-06-25 17:18:54 - src.data_loader - INFO - Feature vector composition:
+2025-06-25 17:18:54 - src.data_loader - INFO -   - Spectrogram features: 231
+2025-06-25 17:18:54 - src.data_loader - INFO -   - Wavelet features: 276
+2025-06-25 17:18:54 - src.data_loader - INFO -   - FFT statistics: 6
+2025-06-25 17:18:54 - src.data_loader - INFO -   - Central frequency features: 5
+2025-06-25 17:18:54 - src.data_loader - INFO -   - Total features (without freq): 513
+2025-06-25 17:38:09 - src.data_loader - INFO - Loaded 92500 samples from new technology dataset
+2025-06-25 17:38:19 - src.data_loader - INFO - 
+Final class distribution:
+2025-06-25 17:38:19 - src.data_loader - INFO - 5G_NR: 18500 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - AM_combined: 60000 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - BPSK: 20000 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - C-V2X_PC5: 18500 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - FMCW: 20000 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - ITS-G5: 18500 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - LTE: 18500 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - PULSED_Air-Ground-MTI: 20000 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - PULSED_Airborne-detection: 20000 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - PULSED_Airborne-range: 20000 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - PULSED_Ground mapping: 20000 samples
+2025-06-25 17:38:19 - src.data_loader - INFO - WiFi: 18500 samples
+2025-06-25 17:38:21 - src.data_loader - INFO - Splitting data into train and test sets
+2025-06-25 17:38:37 - src.data_loader - INFO - Train class distribution: Counter({np.str_('AM_combined'): 48000, np.str_('PULSED_Ground mapping'): 16000, np.str_('PULSED_Air-Ground-MTI'): 16000, np.str_('FMCW'): 16000, np.str_('PULSED_Airborne-detection'): 16000, np.str_('PULSED_Airborne-range'): 16000, np.str_('BPSK'): 16000, np.str_('WiFi'): 14800, np.str_('C-V2X_PC5'): 14800, np.str_('LTE'): 14800, np.str_('ITS-G5'): 14800, np.str_('5G_NR'): 14800})
+2025-06-25 17:38:37 - src.data_loader - INFO - Test class distribution: Counter({np.str_('AM_combined'): 12000, np.str_('PULSED_Airborne-range'): 4000, np.str_('PULSED_Airborne-detection'): 4000, np.str_('PULSED_Ground mapping'): 4000, np.str_('PULSED_Air-Ground-MTI'): 4000, np.str_('FMCW'): 4000, np.str_('BPSK'): 4000, np.str_('ITS-G5'): 3700, np.str_('C-V2X_PC5'): 3700, np.str_('LTE'): 3700, np.str_('WiFi'): 3700, np.str_('5G_NR'): 3700})
+2025-06-25 17:38:37 - src.data_loader - INFO - X_train shape: (218000, 1760)
+2025-06-25 17:38:37 - src.data_loader - INFO - X_test shape: (54500, 1760)
+2025-06-25 17:38:37 - src.data_loader - INFO - Number of classes: 12
+2025-06-25 17:38:37 - src.data_loader - INFO - Class names: ['5G_NR' 'AM_combined' 'BPSK' 'C-V2X_PC5' 'FMCW' 'ITS-G5' 'LTE'
+ 'PULSED_Air-Ground-MTI' 'PULSED_Airborne-detection'
+ 'PULSED_Airborne-range' 'PULSED_Ground mapping' 'WiFi']
+2025-06-25 17:38:37 - main - INFO - X_train shape: (218000, 1760)
+2025-06-25 17:38:37 - main - INFO - X_test shape: (54500, 1760)
+2025-06-25 17:38:37 - main - INFO - Number of classes: 12
+2025-06-25 17:38:37 - main - INFO - Plotting class distributions...
+2025-06-25 17:38:39 - src.utils - INFO - Train/test distribution comparison plot saved to results/plots/train_test_distribution.png
+2025-06-25 17:38:39 - main - INFO - Initializing model trainer...
+2025-06-25 17:38:39 - main - INFO - Training single model...
+2025-06-25 17:38:39 - src.train - INFO - Training data: (218000, 1760), (218000,)
+2025-06-25 17:38:39 - src.train - INFO - Testing data: (54500, 1760), (54500,)
+2025-06-25 17:38:39 - src.train - INFO - Creating model...
+2025-06-25 17:38:39 - src.model - INFO - Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Layer (type)                         ┃ Output Shape                ┃         Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ dense (Dense)                        │ (None, 512)                 │         901,632 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization                  │ (None, 512)                 │           2,048 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout (Dropout)                    │ (None, 512)                 │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_1 (Dense)                      │ (None, 256)                 │         131,328 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_1                │ (None, 256)                 │           1,024 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_1 (Dropout)                  │ (None, 256)                 │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_2 (Dense)                      │ (None, 128)                 │          32,896 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_2                │ (None, 128)                 │             512 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_2 (Dropout)                  │ (None, 128)                 │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_3 (Dense)                      │ (None, 64)                  │           8,256 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_3                │ (None, 64)                  │             256 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_3 (Dropout)                  │ (None, 64)                  │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_4 (Dense)                      │ (None, 12)                  │             780 │
+└──────────────────────────────────────┴─────────────────────────────┴─────────────────┘
+ Total params: 1,078,732 (4.12 MB)
+ Trainable params: 1,076,812 (4.11 MB)
+ Non-trainable params: 1,920 (7.50 KB)
+
+2025-06-25 17:38:39 - src.train - INFO - Training model for 30 epochs with batch size 64
+2025-06-25 17:38:39 - src.model - INFO - Adaptive class weights (AM_combined/LTE reforzados): {0: np.float64(2.454954954954955), 1: np.float64(1.1354166666666665), 2: np.float64(2.2708333333333335), 3: np.float64(2.454954954954955), 4: np.float64(2.2708333333333335), 5: np.float64(2.454954954954955), 6: np.float64(3.6824324324324325), 7: np.float64(2.2708333333333335), 8: np.float64(2.2708333333333335), 9: np.float64(2.2708333333333335), 10: np.float64(2.2708333333333335), 11: np.float64(2.454954954954955)}
+2025-06-25 17:38:39 - src.model - INFO - Class weights: {0: np.float64(2.454954954954955), 1: np.float64(1.1354166666666665), 2: np.float64(2.2708333333333335), 3: np.float64(2.454954954954955), 4: np.float64(2.2708333333333335), 5: np.float64(2.454954954954955), 6: np.float64(3.6824324324324325), 7: np.float64(2.2708333333333335), 8: np.float64(2.2708333333333335), 9: np.float64(2.2708333333333335), 10: np.float64(2.2708333333333335), 11: np.float64(2.454954954954955)}
+2025-06-25 17:38:39 - src.model - INFO - Starting training for 30 epochs with batch size 64
+2025-06-25 17:50:06 - src.train - INFO - Evaluating model on test data
+2025-06-25 17:50:06 - src.model - INFO - Evaluating model on test data
+2025-06-25 17:50:10 - src.train - INFO - Test accuracy: 0.8994
+2025-06-25 17:50:12 - src.model - INFO - Model saved to results/models/final_model.h5
+2025-06-25 17:50:13 - src.train - INFO - Training completed in 693.91 seconds
+2025-06-25 17:50:13 - main - INFO - Test accuracy: 0.8994
+2025-06-25 17:50:13 - src.utils - INFO - Metrics saved to results/logs/training_results.json
+2025-06-25 17:50:13 - main - INFO - Analyzing AM signals specifically...
+2025-06-25 17:50:13 - src.model - INFO - Model: "sequential_1"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Layer (type)                         ┃ Output Shape                ┃         Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ dense_5 (Dense)                      │ (None, 512)                 │         901,632 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_4                │ (None, 512)                 │           2,048 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_4 (Dropout)                  │ (None, 512)                 │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_6 (Dense)                      │ (None, 256)                 │         131,328 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_5                │ (None, 256)                 │           1,024 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_5 (Dropout)                  │ (None, 256)                 │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_7 (Dense)                      │ (None, 128)                 │          32,896 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_6                │ (None, 128)                 │             512 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_6 (Dropout)                  │ (None, 128)                 │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_8 (Dense)                      │ (None, 64)                  │           8,256 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_7                │ (None, 64)                  │             256 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_7 (Dropout)                  │ (None, 64)                  │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_9 (Dense)                      │ (None, 12)                  │             780 │
+└──────────────────────────────────────┴─────────────────────────────┴─────────────────┘
+ Total params: 1,078,732 (4.12 MB)
+ Trainable params: 1,076,812 (4.11 MB)
+ Non-trainable params: 1,920 (7.50 KB)
+
+2025-06-25 17:50:13 - src.model - INFO - Model loaded from results/models/final_model.h5
+2025-06-25 17:50:13 - src.train - INFO - AM Signal Analysis:
+2025-06-25 17:50:13 - src.train - INFO -   Number of AM signals: 12000
+2025-06-25 17:50:13 - src.train - INFO -   Accuracy on AM signals: 0.9092
+2025-06-25 17:50:13 - src.train - INFO -   Recall on AM signals: 0.9092
+2025-06-25 17:50:13 - main - INFO - AM accuracy: 0.9092
+2025-06-25 17:50:13 - main - INFO - AM recall: 0.9092
+2025-06-25 17:50:13 - src.utils - INFO - Metrics saved to results/logs/am_results.json
+2025-06-25 17:50:13 - main - INFO - Analyzing confusions PULSED_Air-Ground-MTI -> AM_combined...
+2025-06-25 17:50:13 - src.model - INFO - Model: "sequential_2"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Layer (type)                         ┃ Output Shape                ┃         Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ dense_10 (Dense)                     │ (None, 512)                 │         901,632 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_8                │ (None, 512)                 │           2,048 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_8 (Dropout)                  │ (None, 512)                 │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_11 (Dense)                     │ (None, 256)                 │         131,328 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_9                │ (None, 256)                 │           1,024 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_9 (Dropout)                  │ (None, 256)                 │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_12 (Dense)                     │ (None, 128)                 │          32,896 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_10               │ (None, 128)                 │             512 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_10 (Dropout)                 │ (None, 128)                 │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_13 (Dense)                     │ (None, 64)                  │           8,256 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_11               │ (None, 64)                  │             256 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_11 (Dropout)                 │ (None, 64)                  │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_14 (Dense)                     │ (None, 12)                  │             780 │
+└──────────────────────────────────────┴─────────────────────────────┴─────────────────┘
+ Total params: 1,078,732 (4.12 MB)
+ Trainable params: 1,076,812 (4.11 MB)
+ Non-trainable params: 1,920 (7.50 KB)
+
+2025-06-25 17:50:14 - src.model - INFO - Model loaded from results/models/final_model.h5
+2025-06-25 17:50:15 - src.train - INFO - Found 214 PULSED_Air-Ground-MTI signals classified as AM_combined.
+2025-06-25 17:50:16 - main - INFO - Total execution time: 1891.27 seconds

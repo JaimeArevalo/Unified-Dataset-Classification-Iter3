@@ -1,0 +1,58 @@
+{
+    "accuracy": 0.9091666666666667,
+    "recall": 0.9091666666666667,
+    "am_count": 12000,
+    "correctly_classified": 10910,
+    "incorrectly_classified": 1090,
+    "classification_report": {
+        "AM_combined": {
+            "precision": 1.0,
+            "recall": 0.9091666666666667,
+            "f1-score": 0.9524225229157574,
+            "support": 12000.0
+        },
+        "BPSK": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "FMCW": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "PULSED_Air-Ground-MTI": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "PULSED_Airborne-detection": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "PULSED_Airborne-range": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "accuracy": 0.9091666666666667,
+        "macro avg": {
+            "precision": 0.16666666666666666,
+            "recall": 0.1515277777777778,
+            "f1-score": 0.15873708715262622,
+            "support": 12000.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 0.9091666666666667,
+            "f1-score": 0.9524225229157574,
+            "support": 12000.0
+        }
+    }
+}
